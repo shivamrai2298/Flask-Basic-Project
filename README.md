@@ -1,0 +1,2 @@
+# Flask Basic Project
+
